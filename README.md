@@ -7,7 +7,6 @@ This project is a simple console-based calculator implemented in Java. It perfor
 Features
 
 Supports four arithmetic operations: addition, subtraction, multiplication, and division.
-
 Handles user input via the Scanner class.
 
 Includes error handling for division by zero.
@@ -18,8 +17,8 @@ Allows continuous calculations until the user exits.
 
 Requirements
 
-Java Development Kit (JDK) 8 or higher
-IDE (e.g., Spring Tool Suite, VS Code, IntelliJ Community Edition) or any text editor
+Java Development Kit (JDK) 8 or higher IDE (e.g., Spring Tool Suite, VS Code, IntelliJ Community Edition) or any text editor
+
 Terminal/Command Prompt for running the program (optional if using IDE)
 
 How to Run

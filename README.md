@@ -75,3 +75,37 @@ The program uses double for numbers to support decimal inputs.
 Division by zero is handled with an error message.
 
 The scanner is properly closed when the program exits.
+
+output Screen
+
+After successful run the code
+
+<img width="400" height="300" alt="Screenshot 2025-08-04 184210" src="https://github.com/user-attachments/assets/871285ac-5c3b-47d7-a14c-07a1ec9e48fb" />
+
+ For addition
+
+ <img width="583" height="532" alt="Screenshot 2025-08-04 184032" src="https://github.com/user-attachments/assets/2ff1f51c-25d6-4a9d-a93e-8ea53380baa3" />
+
+ for subtraction
+
+ <img width="573" height="517" alt="Screenshot 2025-08-04 184100" src="https://github.com/user-attachments/assets/9c290758-b1e0-4273-894a-792302a67381" /> 
+
+ For Multiplication
+ 
+<img width="587" height="509" alt="Screenshot 2025-08-04 184119" src="https://github.com/user-attachments/assets/4840cd90-e497-4102-96f4-d814a37b53c6" />
+
+For Division
+
+<img width="533" height="437" alt="Screenshot 2025-08-04 184137" src="https://github.com/user-attachments/assets/4d68102f-d7e0-4a0d-b567-70df7cfaacf6" />
+ 
+ For exist
+
+<img width="553" height="500" alt="Screenshot 2025-08-04 184157" src="https://github.com/user-attachments/assets/4e926868-6a95-49ed-ac41-82b558360d22" />
+
+
+
+
+
+
+
+
